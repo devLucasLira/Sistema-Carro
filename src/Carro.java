@@ -26,8 +26,15 @@ public class Carro {
             System.out.println("A troca de marchas e possível!");
 
         }
-
     }
+
+    public void aumentarMarcha() {
+        trocarMarcha(marcha+1);
+    }
+    public void diminuirMarcha() {
+        trocarMarcha(marcha-1);
+    }
+
 
     public void acelerar() {
 
